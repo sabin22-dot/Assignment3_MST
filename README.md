@@ -33,9 +33,9 @@ Steps
 cd Assignment3_daa
 mvn compile exec:java -Dexec.mainClass="mst.Main"
 Output Files
-File	Description
-data/ass_3_output.json	Detailed MST results (edges, cost, operations)
-results/result_summary.csv	Performance summary for each dataset
+File Description
+data/ass_3_output.json Detailed MST results (edges, cost, operations)
+results/result_summary.csv Performance summary for each dataset
 Testing
 To run automated tests:
 mvn test
@@ -82,15 +82,15 @@ Output Format
   ]
 }
 Algorithms Used
-Algorithm	Description	Best for
-Prim’s Algorithm	Expands MST from a starting vertex using a priority queue	Dense graphs
-Kruskal’s Algorithm	Sorts all edges and adds them while avoiding cycles (Union–Find)	Sparse graphs
+Algorithm Description Best for
+Prim’s Algorithm Expands MST from a starting vertex using a priority queue Dense graphs
+Kruskal’s Algorithm Sorts all edges and adds them while avoiding cycles (Union–Find) Sparse graphs
 Performance Summary Example
-Graph ID	Vertices	Edges	Prim Cost	Kruskal Cost	Prim Time (ms)	Kruskal Time (ms)
-1	6	8	40	40	1.126	0.245
-2	8	11	70	70	0.026	0.017
-3	10	15	73	73	0.064	0.025
+Graph ID Vertices Edges Prim Cost Kruskal Cost Prim Time (ms) Kruskal Time (ms)
+1 6 8 40 40 1.126 0.245
+2 8 11 70 70 0.026 0.017
+3 10 15 73 73 0.064 0.025
 Additional Features
 CsvWriter.java – exports performance data to CSV
-Utils.java – helper methods for timing, formatting, and performance tracking
+Utils.java – helper methods for timing, formatting, and performance trackingUtils.java – helper methods for timing, formatting, and performance tracking
 
